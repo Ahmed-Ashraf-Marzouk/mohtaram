@@ -1,0 +1,15 @@
+{
+  "name": "arabic-word-filter",
+  "version": "1.0.0",
+  "description": "Hide offensive Arabic terms with customizable country profiles and severity levels.",
+  "author": "Your Name",
+  "license": "MIT",
+  "scripts": {
+    "dev": "echo 'Load unpacked extension in chrome://extensions/'",
+    "lint": "eslint src/ --fix",
+    "test": "echo 'Add tests here'"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  }
+}

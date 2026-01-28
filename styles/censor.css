@@ -1,0 +1,38 @@
+/**
+ * Styling for censored words in the page
+ */
+
+.word-filter-censor {
+  display: inline-block;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: transparent;
+  padding: 2px 4px;
+  border-radius: 3px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.2s ease;
+  position: relative;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.word-filter-censor:hover {
+  background: transparent;
+  color: inherit;
+}
+
+.word-filter-censor:hover::before {
+  content: attr(data-original);
+}
+
+/* Revealed state - show original text */
+.word-filter-censor.revealed {
+  background: transparent;
+  color: inherit;
+}
+
+/* Accessibility: focus states */
+.word-filter-censor:focus {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}

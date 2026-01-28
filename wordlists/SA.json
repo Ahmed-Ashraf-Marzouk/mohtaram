@@ -1,0 +1,26 @@
+{
+  "country": "SA",
+  "dialect": "Saudi Arabic",
+  "version": 1,
+  "levels": {
+    "mild": [
+      "حقير",
+      "وضيع",
+      "سوء",
+      "سيء"
+    ],
+    "strong": [
+      "كس",
+      "طيز",
+      "زبر",
+      "ممسوح",
+      "مسخوط"
+    ],
+    "severe": [
+      "اللعنة",
+      "شنب",
+      "لبوة"
+    ]
+  },
+  "notes": "Saudi Arabic offensive terms. Saudi dialect variants."
+}

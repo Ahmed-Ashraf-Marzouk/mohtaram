@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الإعدادات - Arabic Word Filter</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="options-container">
+    <header>
+      <h1>⚙️ إعدادات الفلتر</h1>
+    </header>
+
+    <main>
+      <!-- Custom Words Section -->
+      <section class="card">
+        <h2>كلمات مخصصة</h2>
+        
+        <div class="form-group">
+          <label for="customWordInput">أضف كلمة مخصصة:</label>
+          <div class="input-group">
+            <input
+              type="text"
+              id="customWordInput"
+              placeholder="أدخل الكلمة بالعربية"
+              autocomplete="off"
+            >
+            <select id="customWordLevel">
+              <option value="mild">خفيف</option>
+              <option value="strong" selected>قوي</option>
+              <option value="severe">شديد جداً</option>
+            </select>
+            <button id="addCustomWordBtn">أضف</button>
+          </div>
+        </div>
+
+        <div id="customWordsList" class="words-list">
+          <!-- Custom words will be rendered here -->
+        </div>
+      </section>
+
+      <!-- Import/Export Section -->
+      <section class="card">
+        <h2>استيراد / تصدير</h2>
+        
+        <div class="form-group">
+          <button id="exportBtn" class="secondary-btn">📥 تصدير الإعدادات</button>
+          <button id="importBtn" class="secondary-btn">📤 استيراد الإعدادات</button>
+          <input
+            type="file"
+            id="importFileInput"
+            accept=".json"
+            style="display: none;"
+          >
+        </div>
+      </section>
+
+      <!-- Blocked Sites Section -->
+      <section class="card">
+        <h2>المواقع المحظورة</h2>
+        
+        <div id="blockedSitesList" class="sites-list">
+          <!-- Blocked sites will be rendered here -->
+        </div>
+      </section>
+
+      <!-- Reset Section -->
+      <section class="card danger">
+        <h2>إعادة تعيين</h2>
+        <button id="resetBtn" class="danger-btn">🔄 إعادة تعيين جميع الإعدادات</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>v1.0.0 • Made with ❤️ for better Arabic web experience</p>
+    </footer>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

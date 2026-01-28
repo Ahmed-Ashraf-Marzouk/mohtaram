@@ -1,0 +1,24 @@
+{
+  "country": "MA",
+  "dialect": "Moroccan Arabic",
+  "version": 1,
+  "levels": {
+    "mild": [
+      "أخرق",
+      "سوء",
+      "سيء"
+    ],
+    "strong": [
+      "كس",
+      "طيز",
+      "ذكر",
+      "بناية"
+    ],
+    "severe": [
+      "الزنى",
+      "الخنا",
+      "الشنتوف"
+    ]
+  },
+  "notes": "Moroccan Arabic offensive terms. Includes Darija variants."
+}

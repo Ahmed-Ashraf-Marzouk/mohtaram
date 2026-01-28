@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arabic Word Filter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header>
+      <h1>🔒 Arabic Word Filter</h1>
+    </header>
+
+    <main>
+      <!-- Status -->
+      <div class="section">
+        <label class="toggle-label">
+          <input type="checkbox" id="enableToggle" class="toggle-switch">
+          <span>تفعيل الفلتر على هذا الموقع</span>
+        </label>
+        <p id="siteStatus" class="status-text"></p>
+      </div>
+
+      <!-- Country Selection -->
+      <div class="section">
+        <label for="countrySelect">اختر الدولة / اللهجة:</label>
+        <select id="countrySelect">
+          <option value="EG">مصر (Egyptian)</option>
+          <option value="SA">السعودية (Saudi)</option>
+          <option value="SY">الشام (Levantine)</option>
+          <option value="MA">المغرب (Moroccan)</option>
+        </select>
+      </div>
+
+      <!-- Severity Level -->
+      <div class="section">
+        <label>مستوى الشدة:</label>
+        <div class="severity-buttons">
+          <button data-severity="mild" class="severity-btn">خفيف</button>
+          <button data-severity="strong" class="severity-btn active">قوي</button>
+          <button data-severity="severe" class="severity-btn">شديد جداً</button>
+        </div>
+      </div>
+
+      <!-- Advanced Options -->
+      <div class="section">
+        <details>
+          <summary>خيارات متقدمة</summary>
+          <label class="toggle-label">
+            <input type="checkbox" id="partialMatchesToggle" class="toggle-switch">
+            <span>إخفاء المطابقات الجزئية</span>
+          </label>
+        </details>
+      </div>
+
+      <!-- Quick Actions -->
+      <div class="section">
+        <button id="reportWordBtn" class="action-btn">📝 الإبلاغ عن كلمة</button>
+        <button id="optionsBtn" class="action-btn">⚙️ الإعدادات</button>
+      </div>
+    </main>
+
+    <footer>
+      <p>v1.0.0 • <a href="#" id="privacyLink">سياسة الخصوصية</a></p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
